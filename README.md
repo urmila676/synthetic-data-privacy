@@ -33,7 +33,11 @@ GaussianCopula is not a deep learning model — it fits a multivariate Gaussian 
 ## Demo
 
 
-https://github.com/user-attachments/assets/81ac25b1-4943-4c3d-af8b-20db2527ff89
+[▶ Watch Project Demonstration](https://github.com/urmila676/synthetic-data-privacy/blob/main/assets/demo.mp4)
+
+[🚀 Try the Live Application](https://synthetic-data-privacy.streamlit.app/)
+
+
 
 
 ---
