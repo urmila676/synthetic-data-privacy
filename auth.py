@@ -18,9 +18,9 @@ DB_PATH = DATA_DIR / "users.sqlite3"
 
 def _connect():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH, timeout=15)
+    conn = sqlite3.connect(DB_PATH, timeout=60)
     conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA journal_mode=WAL")
+    conn.execute("PRAGMA busy_timeout=60000")
     # New accounts do not require a phone number. Migrate an older local DB
     # whose phone column was NOT NULL so multiple password-only accounts work.
     info = conn.execute("PRAGMA table_info(users)").fetchall()
