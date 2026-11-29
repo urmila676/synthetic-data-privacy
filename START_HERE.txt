@@ -1,0 +1,7 @@
+CONFERENCE UI AND PRIVACY UPDATE
+1. Stop Streamlit (Ctrl+C). Back up your existing project folder.
+2. Extract this ZIP and copy its contents into the existing project folder, replacing matching files. Include the .streamlit folder. Keep .venv and data (account database).
+3. In the terminal in the project folder, activate your existing virtual environment and run:
+   python -m streamlit run app.py
+4. Refresh the browser. Try the fictional healthcare sample, request 1000 rows, review recommended exclusions, generate, compare and download both files.
+Quality target: 80%, not guaranteed. The app can try up to three models; this may take longer. Candidate ranking uses heuristic privacy checks, not a formal anonymity guarantee. Quality is measured against the prepared source after privacy changes. Actual SDV/Streamlit execution and large requests must be tested on your machine. No new dependencies required for this update.
