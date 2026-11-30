@@ -25,7 +25,7 @@ def _connect():
     # whose phone column was NOT NULL so multiple password-only accounts work.
     info = conn.execute("PRAGMA table_info(users)").fetchall()
     if not info:
-        conn.execute("""CREATE TABLE users (
+        conn.execute("""CREATE TABLE IF NOT EXISTS users (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             full_name TEXT NOT NULL,
             username TEXT NOT NULL COLLATE NOCASE UNIQUE,
