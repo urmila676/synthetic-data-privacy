@@ -748,7 +748,7 @@ def run_generation(config):
     try:
         meta=detect_metadata(real).to_dict()
         meta=_apply_overrides(meta,{c:t for c,t in st.session_state.get(K.OVERRIDES,{}).items() if c in real and c not in config['groups']})
-        models=list(dict.fromkeys([config['model_name'],'GaussianCopula','CTGAN','TVAE']))
+        models = ['GaussianCopula']
         best=None; attempts=[]
         r=real.sample(min(len(real),2000),random_state=42)
         status=st.empty()
